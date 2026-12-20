@@ -1,0 +1,20 @@
+/.gradle/
+/.harmony-tooling/
+/build/
+/run/
+/.idea/
+/.vscode/
+/bin/
+/out/
+*.iml
+*.log
+
+# Added by DevSecOps Git Guardian
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+.ssh
+.credentials
+secrets.json

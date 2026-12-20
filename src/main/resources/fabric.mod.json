@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "harmony",
+  "version": "${version}",
+  "name": "Harmony Client",
+  "description": "A modular client-side Fabric mod for Minecraft.",
+  "authors": ["Harmony contributors"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.harmony.client.HarmonyClient"]
+  },
+  "depends": {
+    "fabricloader": ">=${loader}",
+    "minecraft": "${minecraft}",
+    "java": ">=21",
+    "fabric-api": ">=${fabricApi}"
+  }
+}
